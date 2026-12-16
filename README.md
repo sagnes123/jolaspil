@@ -1,4 +1,3 @@
-# jólaspil
 
 1. Leikmenn byrja á því að leggja öll spilin á hvolf á borðið.
 1.Leikmenn skiptast á að snúa við tveimur spilum í einu.
